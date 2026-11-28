@@ -11,11 +11,11 @@
 #define LDR_LIGHT_DETECTED LOW
 
 // Servo movement limits and tuning
-#define SERVO_MIN_ANGLE  10   // Minimum safe angle (degrees)
-#define SERVO_MAX_ANGLE  170  // Maximum safe angle (degrees)
+#define SERVO_MIN_ANGLE  0    // Minimum safe angle (degrees)
+#define SERVO_MAX_ANGLE  180  // Maximum safe angle (degrees)
 #define SERVO_START_POS  90   // Initial center position (degrees)
-#define STEP_ANGLE       2    // Degrees to move per adjustment
-#define LOOP_DELAY_MS    50   // Delay between sensor reads (ms)
+#define STEP_ANGLE       5    // Degrees to move per adjustment (avoids SG90 deadband)
+#define LOOP_DELAY_MS    80   // Delay between sensor reads (ms)
 
 // Set to -1 if the servo rotates away from the light instead of toward it
 #define DIRECTION_SIGN   1
