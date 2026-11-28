@@ -6,8 +6,9 @@
 #define LDR_RIGHT_PIN  4  // D4: LDR 2 (Right) digital module (DO)
 #define SERVO_PIN      5  // D5: Servo signal pin
 
-// Set to HIGH if your LDR modules output HIGH when light is detected, or LOW if active-low.
-#define LDR_LIGHT_DETECTED HIGH
+// Most LM393-based LDR sensor modules output LOW when bright light is detected.
+// Change to HIGH if your LDR modules output HIGH in bright light.
+#define LDR_LIGHT_DETECTED LOW
 
 // Servo movement limits and tuning
 #define SERVO_MIN_ANGLE  0    // Minimum safe angle (degrees)
