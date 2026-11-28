@@ -15,7 +15,7 @@ void setup() {
   delay(500);
 
   Serial.println(F("Smart Solar Tracker initialized"));
-  Serial.println(F("LDR Left: D2 | LDR Right: D3 | Servo: D4"));
+  Serial.println(F("LDR 1 (Left): D3 | LDR 2 (Right): D4 | Servo: D5"));
 }
 
 void loop() {
@@ -37,11 +37,11 @@ void loop() {
     }
   }
 
-  Serial.print(F("Left(D2): "));
+  Serial.print(F("LDR1(D3): "));
   Serial.print(leftLit ? F("LIGHT") : F("DARK "));
-  Serial.print(F(" | Right(D3): "));
+  Serial.print(F(" | LDR2(D4): "));
   Serial.print(rightLit ? F("LIGHT") : F("DARK "));
-  Serial.print(F(" | Servo(D4): "));
+  Serial.print(F(" | Servo(D5): "));
   Serial.print(currentAngle);
   Serial.println(F(" deg"));
 

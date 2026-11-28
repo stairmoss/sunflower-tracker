@@ -2,9 +2,9 @@
 #define CONFIG_H
 
 // Digital pin assignments
-#define LDR_LEFT_PIN   2  // D2: Left LDR digital module (DO)
-#define LDR_RIGHT_PIN  3  // D3: Right LDR digital module (DO)
-#define SERVO_PIN      4  // D4: Servo signal pin
+#define LDR_LEFT_PIN   3  // D3: LDR 1 (Left) digital module (DO)
+#define LDR_RIGHT_PIN  4  // D4: LDR 2 (Right) digital module (DO)
+#define SERVO_PIN      5  // D5: Servo signal pin
 
 // Most LM393-based LDR sensor modules output LOW when bright light is detected.
 // Change to HIGH if your LDR modules output HIGH in bright light.
